@@ -45,7 +45,7 @@ export default function Slider() {
         <div className="img-slider">
           <p className="image-info">{Description(sliderIndex)}</p>
           <img
-            src={`public/images/img-${sliderIndex}.jpg`}
+            src={`${import.meta.env.BASE_URL}images/img-${sliderIndex}.jpg`}
             alt=""
             className="slider-img"
           />
